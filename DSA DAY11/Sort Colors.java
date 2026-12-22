@@ -28,7 +28,7 @@ class Main {
             }
         }
 
-        System.out.print("Sorted array: ");
+        System.out.print(" ");
         for (int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
         }
