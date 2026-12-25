@@ -165,4 +165,47 @@ class Main {
             System.out.print(arr[i] + " ");
         }
     }
+}
+    import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        String[] arr = new String[n];
+
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.next();
+        }
+
+        // Bubble Sort
+        for (int i = 0; i < n - 1; i++) {
+
+            for (int j = 0; j < n - i - 1; j++) {
+
+                if (arr[j].compareTo(arr[j + 1]) > 0) {
+                    String temp = arr[j];
+                    arr[j] = arr[j + 1];
+                    arr[j + 1] = temp;
+                }
+            }
+
+            // Print after every iteration
+            for (int j = 0; j < n; j++) {
+                System.out.print(arr[j] + " ");
+            }
+
+           
+        }
+
+        // Print final sorted names
+        for (int i = 0; i < n; i++) {
+            System.out.print(arr[i] + " ");
+        }
+
+      
+
+        sc.close();
+    }
 }*/
