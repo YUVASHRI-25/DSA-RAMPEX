@@ -1,38 +1,41 @@
 
 import java.util.*;
 
-class Main {
+public class killermonsters {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
         int t = sc.nextInt();
 
-        StringBuilder ans = new StringBuilder();
-
         while (t-- > 0) {
             int n = sc.nextInt();
 
             Stack<Integer> st = new Stack<>();
+            int[] ans = new int[n];
 
             for (int i = 0; i < n; i++) {
-                int x = sc.nextInt();
+                int strength = sc.nextInt();
 
-                while (!st.isEmpty() && st.peek() <= x) {
+                while (!st.isEmpty() && st.peek() <= strength) {
                     st.pop();
                 }
 
-                st.push(x);
+                st.push(strength);
 
-                if (i > 0) {
-                    ans.append(" ");
-                }
-
-                ans.append(st.size());
+                ans[i] = st.size();
             }
 
-            ans.append("\n");
+            for (int i = 0; i < n; i++) {
+                System.out.print(ans[i]);
+
+                if (i < n - 1) {
+                    System.out.print(" ");
+                }
+            }
+
+            System.out.println();
         }
 
-        System.out.print(ans);
+        sc.close();
     }
 }
